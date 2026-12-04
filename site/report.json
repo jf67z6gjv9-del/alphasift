@@ -3,12 +3,12 @@
   "object": "DailyReport",
   "trade_date": "2026-12-04",
   "pack_trade_date": "2026-12-04",
-  "expected_trade_date": "2026-12-04",
-  "pack_is_stale": false,
-  "stale_reason": null,
+  "expected_trade_date": "2026-12-05",
+  "pack_is_stale": true,
+  "stale_reason": "pack_trade_date=2026-12-04 < expected_trade_date=2026-12-05",
   "detail_url": "",
   "market": "cn",
-  "generated_at": "2026-12-04T15:10:02.574299+00:00",
+  "generated_at": "2026-12-04T19:23:46.384916+00:00",
   "usage_policy": "cn_only_regime_slice_only",
   "strategy_display_names": {
     "balanced_alpha": "均衡多因子",
@@ -27,57 +27,57 @@
   "strategy_track_stats": {
     "balanced_alpha": {
       "track": "rules",
-      "t5_matched": 10,
-      "t5_avg_excess_pct": 9.91,
-      "t5_beat_rate_pct": 60.0
+      "t5_matched": 15,
+      "t5_avg_excess_pct": 6.32,
+      "t5_beat_rate_pct": 53.3
     },
     "blue_chip_income": {
       "track": "rules",
-      "t5_matched": 10,
-      "t5_avg_excess_pct": -6.22,
-      "t5_beat_rate_pct": 0.0
+      "t5_matched": 15,
+      "t5_avg_excess_pct": -3.68,
+      "t5_beat_rate_pct": 26.7
     },
     "capital_heat": {
       "track": "rules",
-      "t5_matched": 10,
-      "t5_avg_excess_pct": 11.74,
-      "t5_beat_rate_pct": 80.0
+      "t5_matched": 15,
+      "t5_avg_excess_pct": 9.56,
+      "t5_beat_rate_pct": 73.3
     },
     "dual_low": {
       "track": "rules",
-      "t5_matched": 10,
-      "t5_avg_excess_pct": -0.47,
-      "t5_beat_rate_pct": 50.0
+      "t5_matched": 15,
+      "t5_avg_excess_pct": 0.05,
+      "t5_beat_rate_pct": 60.0
     },
     "low_volatility_quality": {
       "track": "rules",
-      "t5_matched": 10,
-      "t5_avg_excess_pct": -5.28,
-      "t5_beat_rate_pct": 0.0
+      "t5_matched": 15,
+      "t5_avg_excess_pct": -2.22,
+      "t5_beat_rate_pct": 33.3
     },
     "momentum_quality": {
       "track": "rules",
-      "t5_matched": 10,
-      "t5_avg_excess_pct": -3.12,
-      "t5_beat_rate_pct": 30.0
+      "t5_matched": 15,
+      "t5_avg_excess_pct": -0.63,
+      "t5_beat_rate_pct": 33.3
     },
     "oversold_reversal": {
       "track": "rules",
-      "t5_matched": 10,
-      "t5_avg_excess_pct": 3.12,
-      "t5_beat_rate_pct": 80.0
+      "t5_matched": 15,
+      "t5_avg_excess_pct": 3.04,
+      "t5_beat_rate_pct": 86.7
     },
     "quality_value": {
       "track": "rules",
-      "t5_matched": 10,
-      "t5_avg_excess_pct": -4.62,
-      "t5_beat_rate_pct": 0.0
+      "t5_matched": 15,
+      "t5_avg_excess_pct": -2.6,
+      "t5_beat_rate_pct": 26.7
     },
     "shrink_pullback": {
       "track": "rules",
-      "t5_matched": 10,
-      "t5_avg_excess_pct": -6.2,
-      "t5_beat_rate_pct": 0.0
+      "t5_matched": 15,
+      "t5_avg_excess_pct": -3.74,
+      "t5_beat_rate_pct": 26.7
     }
   },
   "market_regime": {
@@ -6201,55 +6201,322 @@
   "announcement_risks": {
     "checked_count": 20,
     "flagged_count": 0,
-    "by_code": {},
+    "by_code": {
+      "002011": {
+        "code": "002011",
+        "name": "盾安环境",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "回购增持"
+        ],
+        "announcement_summary": "2026-11-10 关于完成工商变更登记并换发营业执照的公告 | 2026-11-02 关于变更办公地址的公告 | 2026-10-29 关于2023年限制性股票与股票期权激励计划部分限制性股票回购注销完成的公告",
+        "matched_announcement": "关于完成工商变更登记并换发营业执照的公告",
+        "announcement_date": "2026-11-10",
+        "days_ago": 24,
+        "recency": "old",
+        "consensus_count": 2
+      },
+      "603369": {
+        "code": "603369",
+        "name": "今世缘",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-11-17 江苏今世缘酒业股份有限公司关于2020年股票期权激励计划剩余股票期权注销完成的公告 | 2026-10-31 江苏今世缘酒业股份有限公司2026年1至9月份与行业相关的定期经营数据公告 | 2026-10-31 江苏今世缘酒业股份有限公司第六届董事会第三次会议决议公告",
+        "matched_announcement": "江苏今世缘酒业股份有限公司关于2020年股票期权激励计划剩余股票期权注销完成的公告",
+        "announcement_date": "2026-11-17",
+        "days_ago": 17,
+        "recency": "mid",
+        "consensus_count": 2
+      },
+      "600312": {
+        "code": "600312",
+        "name": "平高电气",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "重大合同"
+        ],
+        "announcement_summary": "2026-11-17 河南平高电气股份有限公司第九届董事会第二十五次会议决议公告 | 2026-11-04 河南平高电气股份有限公司中标公告 | 2026-10-22 河南平高电气股份有限公司第九届董事会第二十四次会议决议公告",
+        "matched_announcement": "河南平高电气股份有限公司第九届董事会第二十五次会议决议公告",
+        "announcement_date": "2026-11-17",
+        "days_ago": 17,
+        "recency": "mid",
+        "consensus_count": 2
+      },
+      "688169": {
+        "code": "688169",
+        "name": "石头科技",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "回购增持"
+        ],
+        "announcement_summary": "2026-12-03 北京石头世纪科技股份有限公司关于以集中竞价交易方式回购公司股份的进展公告 | 2026-12-01 北京石头世纪科技股份有限公司关于变更注册资本、修订《公司章程》并办理工商变更登记的公告 | 2026-12-01 北京石头世纪科技股份有限公司第三届董事会第二十四次会议决议公告",
+        "matched_announcement": "北京石头世纪科技股份有限公司关于以集中竞价交易方式回购公司股份的进展公告",
+        "announcement_date": "2026-12-03",
+        "days_ago": 1,
+        "recency": "recent",
+        "consensus_count": 2
+      },
+      "601166": {
+        "code": "601166",
+        "name": "兴业银行",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-11-26 兴业银行关于2021年第二期二级资本债券（品种一）赎回完成的公告 | 2026-10-30 兴业银行2026年第三季度报告 | 2026-10-30 兴业银行关于变更会计师事务所的公告",
+        "matched_announcement": "兴业银行关于2021年第二期二级资本债券（品种一）赎回完成的公告",
+        "announcement_date": "2026-11-26",
+        "days_ago": 8,
+        "recency": "mid",
+        "consensus_count": 1
+      },
+      "600570": {
+        "code": "600570",
+        "name": "恒生电子",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "业绩"
+        ],
+        "announcement_summary": "2026-12-02 恒生电子股份有限公司关于与关联人共同投资暨关联交易的公告 | 2026-12-02 恒生电子股份有限公司第九届董事会第十七次会议决议公告 | 2026-11-18 恒生电子股份有限公司关于召开2026年第三季度业绩说明会的公告",
+        "matched_announcement": "恒生电子股份有限公司关于与关联人共同投资暨关联交易的公告",
+        "announcement_date": "2026-12-02",
+        "days_ago": 2,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "601117": {
+        "code": "601117",
+        "name": "中国化学",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "业绩"
+        ],
+        "announcement_summary": "2026-11-25 中国化学关于经营情况简报的公告（2026年1-10月） | 2026-11-06 中国化学关于2022年限制性股票激励计划第三个解除限售期解除限售股份上市流通的提示性公告 | 2026-10-30 中国化学关于举办2026年第三季度业绩说明会的公告",
+        "matched_announcement": "中国化学关于经营情况简报的公告（2026年1-10月）",
+        "announcement_date": "2026-11-25",
+        "days_ago": 9,
+        "recency": "mid",
+        "consensus_count": 1
+      },
+      "600642": {
+        "code": "600642",
+        "name": "申能股份",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "业绩"
+        ],
+        "announcement_summary": "2026-11-19 申能股份有限公司关于参与公募REITs项目战略配售暨关联交易的公告 | 2026-11-14 申能股份有限公司关于召开2026年第三季度业绩说明会的公告 | 2026-11-06 申能股份有限公司关于公募REITs申报发行工作的进展公告",
+        "matched_announcement": "申能股份有限公司关于参与公募REITs项目战略配售暨关联交易的公告",
+        "announcement_date": "2026-11-19",
+        "days_ago": 15,
+        "recency": "mid",
+        "consensus_count": 1
+      },
+      "603233": {
+        "code": "603233",
+        "name": "大参林",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "业绩",
+          "回购增持",
+          "诉讼担保"
+        ],
+        "announcement_summary": "2026-12-01 大参林医药集团股份有限公司关于对子公司提供担保的进展公告 | 2026-11-24 大参林医药集团股份有限公司关于召开2026年第三季度业绩说明会的公告 | 2026-11-18 大参林医药集团股份有限公司关于注销回购股份减少注册资本暨通知债权人的公告",
+        "matched_announcement": "大参林医药集团股份有限公司关于对子公司提供担保的进展公告",
+        "announcement_date": "2026-12-01",
+        "days_ago": 3,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "603799": {
+        "code": "603799",
+        "name": "华友钴业",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "回购增持"
+        ],
+        "announcement_summary": "2026-12-01 华友钴业关于以集中竞价交易方式回购公司股份的进展公告 | 2026-11-27 华友钴业关于以集中竞价交易方式首次回购公司股份暨回购进展公告 | 2026-11-25 华友钴业关于以集中竞价交易方式回购股份的回购报告书",
+        "matched_announcement": "华友钴业关于以集中竞价交易方式回购公司股份的进展公告",
+        "announcement_date": "2026-12-01",
+        "days_ago": 3,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "600887": {
+        "code": "600887",
+        "name": "伊利股份",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "回购增持"
+        ],
+        "announcement_summary": "2026-12-02 内蒙古伊利实业集团股份有限公司关于股份回购进展公告 | 2026-11-21 北京天驰君泰律师事务所关于内蒙古伊利实业集团股份有限公司2026年第二次临时股东会的法律意见书 | 2026-11-21 内蒙古伊利实业集团股份有限公司2026年第二次临时股东会决议公告",
+        "matched_announcement": "内蒙古伊利实业集团股份有限公司关于股份回购进展公告",
+        "announcement_date": "2026-12-02",
+        "days_ago": 2,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "600993": {
+        "code": "600993",
+        "name": "马应龙",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-10-30 马应龙2026年第三季度报告",
+        "matched_announcement": "马应龙2026年第三季度报告",
+        "announcement_date": "2026-10-30",
+        "days_ago": 35,
+        "recency": "old",
+        "consensus_count": 1
+      },
+      "002555": {
+        "code": "002555",
+        "name": "三七互娱",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "回购增持"
+        ],
+        "announcement_summary": "2026-11-27 第七届董事会第十三次会议决议公告 | 2026-11-27 关于子公司增资扩股暨关联交易的公告 | 2026-11-20 关于回购股份注销完成暨股份变动的公告",
+        "matched_announcement": "第七届董事会第十三次会议决议公告",
+        "announcement_date": "2026-11-27",
+        "days_ago": 7,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "000001": {
+        "code": "000001",
+        "name": "平安银行",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-11-18 关于2026年二级资本债券（债券通）发行完毕的公告 | 2026-10-24 关联交易公告 | 2026-10-24 董事会决议公告",
+        "matched_announcement": "关于2026年二级资本债券（债券通）发行完毕的公告",
+        "announcement_date": "2026-11-18",
+        "days_ago": 16,
+        "recency": "mid",
+        "consensus_count": 1
+      },
+      "002432": {
+        "code": "002432",
+        "name": "九安医疗",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "回购增持"
+        ],
+        "announcement_summary": "2026-11-21 关于召开2026年第三次临时股东会的通知 | 2026-11-21 第七届董事会第十次会议决议公告 | 2026-11-21 关于出售已回购股份结果、股份变动及注销已回购股份的公告",
+        "matched_announcement": "关于召开2026年第三次临时股东会的通知",
+        "announcement_date": "2026-11-21",
+        "days_ago": 13,
+        "recency": "mid",
+        "consensus_count": 1
+      },
+      "601997": {
+        "code": "601997",
+        "name": "贵阳银行",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "诉讼担保"
+        ],
+        "announcement_summary": "2026-12-03 贵阳银行股份有限公司第六届董事会2026年度第五次临时会议决议公告 | 2026-12-03 贵阳银行股份有限公司关于股东股份质押展期的公告 | 2026-11-11 贵阳银行股份有限公司优先股股息派发实施公告",
+        "matched_announcement": "贵阳银行股份有限公司第六届董事会2026年度第五次临时会议决议公告",
+        "announcement_date": "2026-12-03",
+        "days_ago": 1,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "601216": {
+        "code": "601216",
+        "name": "君正集团",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "诉讼担保"
+        ],
+        "announcement_summary": "2026-12-04 君正集团第七届董事会第四次会议决议公告 | 2026-12-04 君正集团关于全资子公司参与竞拍探矿权未竞得的公告 | 2026-12-02 君正集团关于2026年11月为子公司提供担保的进展公告",
+        "matched_announcement": "君正集团第七届董事会第四次会议决议公告",
+        "announcement_date": "2026-12-04",
+        "days_ago": 0,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "301000": {
+        "code": "301000",
+        "name": "肇民科技",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-12-01 17:10:11 关于使用闲置募集资金和自有资金进行现金管理的进展公告 | 2026-11-27 11:38:08 中信证券股份有限公司关于上海肇民新材料科技股份有限公司首次公开发行股票募投项目结项的核查意见 | 2026-11-27 11:38:08 关于公司首次公开发行股票募投项目结项的公告",
+        "matched_announcement": "关于使用闲置募集资金和自有资金进行现金管理的进展公告",
+        "announcement_date": "2026-12-01",
+        "days_ago": 3,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "002048": {
+        "code": "002048",
+        "name": "宁波华翔",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-10-30 2026年三季度报告",
+        "matched_announcement": "2026年三季度报告",
+        "announcement_date": "2026-10-30",
+        "days_ago": 35,
+        "recency": "old",
+        "consensus_count": 1
+      },
+      "601156": {
+        "code": "601156",
+        "name": "东航物流",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-11-06 东航物流第三届董事会2026年第11次会议决议公告 | 2026-11-06 东航物流关于聘任高级管理人员的公告 | 2026-10-31 东航物流2026年第三季度报告",
+        "matched_announcement": "东航物流第三届董事会2026年第11次会议决议公告",
+        "announcement_date": "2026-11-06",
+        "days_ago": 28,
+        "recency": "old",
+        "consensus_count": 1
+      }
+    },
     "flagged_items": [],
-    "errors": [
-      "announcement screening skipped: announcement risk screening timed out after 25s"
-    ]
+    "errors": []
   },
   "market_news": {
     "items": [
       {
-        "title": "英伟达跌幅扩大至8.1%",
-        "summary": "【行情】英伟达跌幅扩大至8.1%，报138.370美元/股，总市值报3.33万亿美元。",
-        "published_at": "12-04 23:04",
+        "title": "黑石旗下750亿美元私人信用基金赎回请求回落 新份额销售依然滞后",
+        "summary": "【黑石旗下750亿美元私人信用基金赎回请求回落 新份额销售依然滞后】资产管理巨头黑石集团（Blackstone）旗下旗舰私人信用基金——同时也是全球规模最大的同类基金——在第四季度要约收购中录得赎回请求下降，这是全行业赎回压力正在缓解的最新迹象。作为这一数万亿美元资产类别的风向…",
+        "published_at": "12-05 03:18",
         "source": "东方财富7x24",
         "category": "海外市场"
       },
       {
-        "title": "SpaceX日内跌幅扩大至5%",
-        "summary": "【行情】SpaceX日内跌幅扩大至5%。",
-        "published_at": "12-04 23:02",
+        "title": "Anthropic与OpenAI因AI智能体逃逸问题面临欧盟正式调查",
+        "summary": "据报道，Anthropic与OpenAI因AI智能体逃逸问题面临欧盟正式调查。",
+        "published_at": "12-05 02:02",
+        "source": "东方财富7x24",
+        "category": "板块产业"
+      },
+      {
+        "title": "英伟达可能推迟提交季度财报",
+        "summary": "【英伟达可能推迟提交季度财报】据报道，英伟达可能推迟提交季度财报。截至周四晚些时候，英伟达的申报文件仍未定稿。",
+        "published_at": "12-05 00:26",
         "source": "东方财富7x24",
         "category": "市场要闻"
       },
       {
-        "title": "闪迪抹去盘初近4%的跌幅转涨",
-        "summary": "【行情】闪迪抹去盘初近4%的跌幅转涨。",
-        "published_at": "12-04 22:56",
+        "title": "英伟达表示高级管理层将代表公司出席台积电亚利桑那州活动",
+        "summary": "英伟达表示高级管理层将代表公司出席台积电亚利桑那州活动。",
+        "published_at": "12-05 00:18",
         "source": "东方财富7x24",
         "category": "市场要闻"
       },
       {
-        "title": "Anthropic股价盘中创上市新高后迅速转跌 跌幅扩大至5.5%",
-        "summary": "【Anthropic股价盘中创上市新高后迅速转跌 跌幅扩大至5.5%】Anthropic（ANT）股价盘中一度触及124.17美元，创上市以来新高，随后快速跳水。截至美东时间12月4日9:47，股价报114.44美元，下跌5.45%，较盘中高点回落约7.8%。此前，该股已连续7…",
-        "published_at": "12-04 22:48",
+        "title": "甲骨文日内跌幅扩大至8% 创逾三年以来新低",
+        "summary": "【行情】甲骨文日内跌幅扩大至8%，创逾三年以来新低。",
+        "published_at": "12-04 23:38",
+        "source": "东方财富7x24",
+        "category": "市场要闻"
+      },
+      {
+        "title": "甲骨文2031年到期美元债收益率升至8.47% 创历史新高",
+        "summary": "据Tradeweb数据，甲骨文2031年到期美元债收益率升至8.47%，创历史新高。",
+        "published_at": "12-04 23:25",
         "source": "东方财富7x24",
         "category": "海外市场"
-      },
-      {
-        "title": "Anthropic股价连续7个交易日上涨 盘中创上市新高 将于12月21日纳入纳指100",
-        "summary": "【Anthropic股价连续7个交易日上涨 盘中创上市新高 将于12月21日纳入纳指100】Anthropic（ANT）股价连续第7个交易日上涨，盘中最高触及124.08美元，创上市以来新高。截至目前，股价报123.93美元，上涨2.39%。纳斯达克此前宣布，Anthropic…",
-        "published_at": "12-04 22:38",
-        "source": "东方财富7x24",
-        "category": "海外市场"
-      },
-      {
-        "title": "袁记食品香港IPO定价每股24.48港元 募资约3.99亿港元",
-        "summary": "【袁记食品香港IPO定价每股24.48港元 募资约3.99亿港元】根据香港交易所公告，袁记食品香港首次公开募股(IPO)募集资金总额为3.993亿港元。IPO定价为每股24.48港元，招股价区间为23至28港元。香港公开发售获22.56倍认购。国际发售获1.48倍认购。",
-        "published_at": "12-04 22:38",
-        "source": "东方财富7x24",
-        "category": "市场要闻"
       }
     ],
     "sources": [
@@ -6311,7 +6578,7 @@
     "errors": []
   },
   "degradation": [
-    "Announcement screening: announcement screening skipped: announcement risk screening timed out after 25s"
+    "Stale pack: pack_trade_date=2026-12-04 < expected_trade_date=2026-12-05"
   ],
   "non_goals": [
     "量化形态观测与回测基准，非投资建议。",
@@ -6610,10 +6877,11 @@
   "ai_brief": {
     "mode": "rule_fallback",
     "model": null,
-    "headline": "盘面处于冰点阶段，上涨 8.2%（中位数 -4.33%），涨跌停 37/61（封板率 57.8%），跨策略共识 4 只",
+    "headline": "【旧包降级】盘面处于冰点阶段，上涨 8.2%（中位数 -4.33%），涨跌停 37/61（封板率 57.8%），跨策略共识 4 只",
     "regime_interpretation": "2026-12-04 全市场情绪处于「冰点」阶段：全市场上涨占比 8.2%、中位数 -4.33%，成交额 20401亿；非 ST 涨停 37 只 / 跌停 61 只，首板封板率 57.8%，连板最高 3 板，昨涨停今日均表现 -3.01%。",
     "consensus_and_ai_edge": "多策略共振标的前列：002011盾安环境(2策略)、603369今世缘(2策略)、600312平高电气(2策略)；行业主要集中在 银行(13.0%)、汽车(6.5%)、机器人(6.5%)。",
     "risk_warnings": [
+      "数据包滞后（包日期 2026-12-04 < 目标日 2026-12-05），盘面与形态仅供参考。",
       "已抽检 20 只核心候选，未触发减持/立案等负面关键词。",
       "短线承接偏弱（非 ST 跌停 61 只，封板率 57.8%），警惕高位接力退潮风险。"
     ],
@@ -6625,6 +6893,6 @@
     "disclaimer": "仅供量化研究与复盘观察，不构成投资建议。",
     "fallback_reason": "no_llm_configured"
   },
-  "im_card_markdown": "**AlphaSift A股盘后观察 (2026-12-04)**\n> 盘面 **冰点**｜上涨 8.2% · 中位 -4.33%｜涨跌停 37/61（封板 57.8%）｜最高 3板 · 昨涨停 -3.01% · 成交 20,401亿\n**⚠️ 公告排雷**：抽检 20 只（降级：announcement screening skipped: announce）\n**策略概览**：规则 10 组共 46 只候选\n**多策略共识(4)**：002011 盾安环境(2策略)、603369 今世缘(2策略)、600312 平高电气(2策略)、688169 石头科技(2策略)\n**盘后摘要**：盘面处于冰点阶段，上涨 8.2%（中位数 -4.33%），涨跌停 37/61（封板率 57.8%），跨策略共识 4 只\n**形态雷达**：20日线低波缩量回踩(13只·观察期·逆风：国电南瑞、特变电工)；红三兵回踩确认(1只·观察期·逆风：贝因美)\n**盘后要闻**：英伟达跌幅扩大至8.1%\n注：量化形态观测与回测基准，非投资建议。",
-  "im_card_chars": 464
+  "im_card_markdown": "**AlphaSift A股盘后观察 (2026-12-04)**\n> ⚠️ **旧包降级**：数据包日期 2026-12-04 落后于目标交易日 2026-12-05，仅供参考\n> 盘面 **冰点**｜上涨 8.2% · 中位 -4.33%｜涨跌停 37/61（封板 57.8%）｜最高 3板 · 昨涨停 -3.01% · 成交 20,401亿\n**✅ 公告排雷**：抽检 20 只暂未见减持/立案/监管等负面关键词\n**策略概览**：规则 10 组共 46 只候选\n**多策略共识(4)**：002011 盾安环境(2策略)、603369 今世缘(2策略)、600312 平高电气(2策略)、688169 石头科技(2策略)\n**盘后摘要**：【旧包降级】盘面处于冰点阶段，上涨 8.2%（中位数 -4.33%），涨跌停 37/61（封板率 57.8%），跨策略共识 4 只\n**形态雷达**：20日线低波缩量回踩(13只·观察期·逆风：国电南瑞、特变电工)；红三兵回踩确认(1只·观察期·逆风：贝因美)\n**盘后要闻**：黑石旗下750亿美元私人信用基金赎回请求回落 新份额销售依然滞后\n注：量化形态观测与回测基准，非投资建议。",
+  "im_card_chars": 517
 }
