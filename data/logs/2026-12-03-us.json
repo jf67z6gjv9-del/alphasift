@@ -1,29 +1,23 @@
 {
   "session": "us",
   "date": "2026-12-03",
-  "finished_at": "2026-12-03T21:39:42+00:00",
+  "finished_at": "2026-12-04T11:08:21+00:00",
   "entries": [
     {
       "market": "us",
       "strategy": "global_value",
       "track": "rules",
-      "status": "ok",
-      "run_id": "71b7cfee3273",
-      "picks": 5,
-      "snapshot_source": "yahoo_screener",
-      "degradation": 0,
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-03",
       "seconds": 0.0
     },
     {
       "market": "us",
       "strategy": "us_momentum_quality",
       "track": "rules",
-      "status": "ok",
-      "run_id": "aa7232c0e665",
-      "picks": 5,
-      "snapshot_source": "yahoo_screener",
-      "degradation": 0,
-      "seconds": 0.1
+      "status": "skipped_duplicate",
+      "error": "already recorded 2026-12-03",
+      "seconds": 0.0
     }
   ],
   "effective_dates": {
