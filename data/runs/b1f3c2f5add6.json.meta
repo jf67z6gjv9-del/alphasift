@@ -1,0 +1,28 @@
+{
+  "schema_version": 3,
+  "run_id": "b1f3c2f5add6",
+  "strategy": "us_momentum_quality",
+  "market": "us",
+  "strategy_version": "1.1",
+  "strategy_category": "framework",
+  "created_at": "2026-12-12T11:54:22.924491+00:00",
+  "picks": 5,
+  "snapshot_count": 2503,
+  "after_filter_count": 1728,
+  "snapshot_source": "yahoo_screener",
+  "source_error_count": 0,
+  "source_errors": [],
+  "degradation_count": 0,
+  "degradation": [],
+  "llm_ranked": false,
+  "llm_coverage": null,
+  "daily_enriched": false,
+  "daily_enrich_count": 0,
+  "daily_source_counts": {},
+  "daily_quality_flag_counts": {},
+  "post_analyzers": [
+    "scorecard"
+  ],
+  "path": "track/data/runs/b1f3c2f5add6.json",
+  "report_path": "track/data/runs/b1f3c2f5add6.md"
+}
