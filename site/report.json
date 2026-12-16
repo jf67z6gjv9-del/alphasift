@@ -3,12 +3,12 @@
   "object": "DailyReport",
   "trade_date": "2026-12-15",
   "pack_trade_date": "2026-12-15",
-  "expected_trade_date": "2026-12-15",
-  "pack_is_stale": false,
-  "stale_reason": null,
+  "expected_trade_date": "2026-12-16",
+  "pack_is_stale": true,
+  "stale_reason": "pack_trade_date=2026-12-15 < expected_trade_date=2026-12-16",
   "detail_url": "",
   "market": "cn",
-  "generated_at": "2026-12-15T08:01:54.110528+00:00",
+  "generated_at": "2026-12-16T04:52:53.076636+00:00",
   "usage_policy": "cn_only_regime_slice_only",
   "strategy_display_names": {
     "balanced_alpha": "均衡多因子",
@@ -27,63 +27,63 @@
   "strategy_track_stats": {
     "balanced_alpha": {
       "track": "rules",
-      "t5_matched": 35,
-      "t5_avg_excess_pct": 2.38,
-      "t5_beat_rate_pct": 45.7
+      "t5_matched": 45,
+      "t5_avg_excess_pct": 1.9,
+      "t5_beat_rate_pct": 44.4
     },
     "blue_chip_income": {
       "track": "rules",
-      "t5_matched": 35,
-      "t5_avg_excess_pct": -1.04,
-      "t5_beat_rate_pct": 48.6
+      "t5_matched": 45,
+      "t5_avg_excess_pct": -0.87,
+      "t5_beat_rate_pct": 46.7
     },
     "capital_heat": {
       "track": "rules",
-      "t5_matched": 35,
-      "t5_avg_excess_pct": 2.75,
-      "t5_beat_rate_pct": 48.6
+      "t5_matched": 45,
+      "t5_avg_excess_pct": 1.68,
+      "t5_beat_rate_pct": 46.7
     },
     "dual_low": {
       "track": "rules",
-      "t5_matched": 35,
-      "t5_avg_excess_pct": 1.46,
-      "t5_beat_rate_pct": 77.1
+      "t5_matched": 45,
+      "t5_avg_excess_pct": 2.96,
+      "t5_beat_rate_pct": 80.0
     },
     "low_volatility_quality": {
       "track": "rules",
-      "t5_matched": 35,
-      "t5_avg_excess_pct": 1.32,
-      "t5_beat_rate_pct": 54.3
+      "t5_matched": 45,
+      "t5_avg_excess_pct": 1.45,
+      "t5_beat_rate_pct": 57.8
     },
     "momentum_quality": {
       "track": "rules",
-      "t5_matched": 35,
-      "t5_avg_excess_pct": -0.74,
-      "t5_beat_rate_pct": 40.0
+      "t5_matched": 45,
+      "t5_avg_excess_pct": -0.12,
+      "t5_beat_rate_pct": 48.9
     },
     "oversold_reversal": {
       "track": "rules",
-      "t5_matched": 35,
-      "t5_avg_excess_pct": 1.7,
-      "t5_beat_rate_pct": 74.3
+      "t5_matched": 45,
+      "t5_avg_excess_pct": 1.84,
+      "t5_beat_rate_pct": 64.4
     },
     "quality_value": {
       "track": "rules",
-      "t5_matched": 35,
-      "t5_avg_excess_pct": 1.85,
-      "t5_beat_rate_pct": 65.7
+      "t5_matched": 45,
+      "t5_avg_excess_pct": 1.84,
+      "t5_beat_rate_pct": 66.7
     },
     "shrink_pullback": {
       "track": "rules",
-      "t5_matched": 35,
-      "t5_avg_excess_pct": 0.24,
-      "t5_beat_rate_pct": 60.0
+      "t5_matched": 45,
+      "t5_avg_excess_pct": 0.14,
+      "t5_beat_rate_pct": 57.8
     },
     "volume_breakout": {
       "track": "rules",
-      "t5_matched": 3,
-      "t5_avg_excess_pct": -2.37,
-      "t5_beat_rate_pct": 0.0
+      "t5_matched": 12,
+      "t5_avg_excess_pct": 1.86,
+      "t5_beat_rate_pct": 58.3
     }
   },
   "market_regime": {
@@ -9047,46 +9047,46 @@
   "market_news": {
     "items": [
       {
-        "title": "双成药业：获准受托生产注射用乙磷康替唑胺钠",
-        "summary": "【双成药业：获准受托生产注射用乙磷康替唑胺钠】双成药业(002693.SZ)公告称，公司近日取得海南省药品监督管理局颁发的变更后《药品生产许可证》，同意接受上海盟科药业委托生产注射用乙磷康替唑胺钠(规格1.0g)，生产地址为海口市秀英区兴国路16号冻干粉针剂三车间生产线。",
-        "published_at": "12-15 15:54",
+        "title": "美媒：黄仁勋将亮相CES 2027 复职后拟重返全球科技展会舞台",
+        "summary": "【美媒：黄仁勋将亮相CES 2027 复职后拟重返全球科技展会舞台】北京时间12月16日，据美国科技媒体The Information报道，知情人士透露，英伟达CEO黄仁勋计划于明年1月以“特邀嘉宾”身份出席在美国拉斯维加斯举行的国际消费电子展（CES 2027），向与会者及分…",
+        "published_at": "12-16 12:45",
         "source": "东方财富7x24",
         "category": "市场要闻"
       },
       {
-        "title": "强瑞技术等成立科技新公司 含工业机器人业务",
-        "summary": "【强瑞技术等成立科技新公司 含工业机器人业务】企查查APP显示，近日，深圳市强瑞中凯科技有限公司成立，经营范围包含：金属制日用品制造；金属制品销售；工业机器人销售；电力电子元器件销售等。企查查股权穿透显示，该公司由强瑞技术等共同持股。",
-        "published_at": "12-15 15:53",
-        "source": "东方财富7x24",
-        "category": "板块产业"
-      },
-      {
-        "title": "10年车龄养护数据出炉：特斯拉最省钱 马斯克称新车型费用更低",
-        "summary": "【10年车龄养护数据出炉：特斯拉最省钱 马斯克称新车型费用更低】全球首富埃隆 · 马斯克（Elon Musk）昨日（12 月 14 日）在 X 平台转发推文，回应“10 年车龄养护成本特斯拉最省钱”，称该数据还包含早期的 Model S 和 Model X 车型，实际养护成本会…",
-        "published_at": "12-15 15:49",
+        "title": "加州之后纽约再出手 英伟达面临第二起重大州级调查",
+        "summary": "【加州之后纽约再出手 英伟达面临第二起重大州级调查】12月16日知情人士透露，纽约州总检察长利蒂希娅·詹姆斯正在调查英伟达（NVDA.US）董事会及公司高层对黄仁勋婚外情的知情程度，以及黄仁勋与客户的业务往来。詹姆斯办公室的调查人员上个月已向英伟达发出传票，这是此次风波以来英伟…",
+        "published_at": "12-16 12:43",
         "source": "东方财富7x24",
         "category": "市场要闻"
       },
       {
-        "title": "白云机场：11月旅客吞吐量同比增长5.89%",
-        "summary": "【白云机场：11月旅客吞吐量同比增长5.89%】白云机场(600004)12月15日公告，2026年11月旅客吞吐量775.4万人次，同比增长5.89%；货邮吞吐量22.74万吨，同比增长4.84%。",
-        "published_at": "12-15 15:49",
+        "title": "天孚通信投资成立光互连科技公司",
+        "summary": "【天孚通信投资成立光互连科技公司】企查查APP显示，近日，丰城天孚光互连科技有限公司成立，经营范围包含：光电子器件制造，光电子器件销售，电子元器件制造，电子元器件零售等。企查查股权穿透显示，该公司由天孚通信间接全资持股。",
+        "published_at": "12-16 12:38",
         "source": "东方财富7x24",
         "category": "市场要闻"
       },
       {
-        "title": "英国竞争监管机构要求Meta向第三方AI助手开放WhatsApp",
-        "summary": "【英国竞争监管机构要求Meta向第三方AI助手开放WhatsApp】当地时间12月14日，英国竞争与市场管理局（CMA）要求Meta在调查期间允许第三方AI助手和智能代理继续通过WhatsApp向英国用户提供服务。CMA认为，Meta可能利用其市场支配地位限制竞争对手接入Wha…",
-        "published_at": "12-15 15:47",
+        "title": "晶泰科技与韩国制药企业JW达成五年战略合作",
+        "summary": "【晶泰科技与韩国制药企业JW达成五年战略合作】晶泰科技宣布与韩国头部制药集团控股平台JW达成五年战略合作，双方将携手推进晶泰控股AI驱动的自主实验室平台在韩国市场的本地化推广与商业化应用，覆盖生物医药、化工材料等多元研发场景。",
+        "published_at": "12-16 12:36",
         "source": "东方财富7x24",
         "category": "板块产业"
       },
       {
-        "title": "统一股份：液冷产品在超充等场景已有商业化订单 目前在公司整体业务中占比很小",
-        "summary": "【统一股份：液冷产品在超充等场景已有商业化订单 目前在公司整体业务中占比很小】统一股份12月15日在互动平台表示，液冷业务是公司战略发展方向，液冷产品在超充、储能、新能源车等场景已有商业化订单，目前在公司整体业务中占比很小。公司将持续依托流体研发能力，推进液冷产品迭代与市场落地。",
-        "published_at": "12-15 15:42",
+        "title": "首开股份、富力地产成立商业运营管理公司",
+        "summary": "【首开股份、富力地产成立商业运营管理公司】企查查APP显示，近日，北京安顺恒和商业运营管理有限公司成立，法定代表人为吴振，注册资本为1000万元，经营范围包含：企业管理；非居住房地产租赁；物业管理；工程管理服务；住宅水电安装维护服务；家具安装和维修服务等。企查查股权穿透显示，该…",
+        "published_at": "12-16 12:36",
         "source": "东方财富7x24",
-        "category": "板块产业"
+        "category": "市场要闻"
+      },
+      {
+        "title": "微信上线“声音清晰度增强”功能",
+        "summary": "【微信上线“声音清晰度增强”功能】记者获悉，微信新版本上线“声音清晰度增强”功能。该功能通过智能算法对听障用户难以听清的频率进行自动增强，从而在语音消息、音视频通话等场景，为听障人群及有需要的用户提供“助听”服务。",
+        "published_at": "12-16 12:35",
+        "source": "东方财富7x24",
+        "category": "市场要闻"
       }
     ],
     "sources": [
@@ -9147,7 +9147,9 @@
     },
     "errors": []
   },
-  "degradation": [],
+  "degradation": [
+    "Stale pack: pack_trade_date=2026-12-15 < expected_trade_date=2026-12-16"
+  ],
   "non_goals": [
     "量化形态观测与回测基准，非投资建议。",
     "Market regime stage is reporting and slice metadata only; never adjusts strategy weights.",
@@ -9398,10 +9400,11 @@
   "ai_brief": {
     "mode": "rule_fallback",
     "model": null,
-    "headline": "盘面处于退潮阶段，上涨 38.5%（中位数 -0.37%），涨跌停 41/31（封板率 57.8%），跨策略共识 2 只",
+    "headline": "【旧包降级】盘面处于退潮阶段，上涨 38.5%（中位数 -0.37%），涨跌停 41/31（封板率 57.8%），跨策略共识 2 只",
     "regime_interpretation": "2026-12-15 全市场情绪处于「退潮」阶段：全市场上涨占比 38.5%、中位数 -0.37%，成交额 13605亿；非 ST 涨停 41 只 / 跌停 31 只，首板封板率 57.8%，连板最高 5 板，昨涨停今日均表现 +0.12%。",
     "consensus_and_ai_edge": "多策略共振标的前列：000400许继电气(3策略)、603345安井食品(2策略)；行业主要集中在 银行(10.9%)、输变电设备(8.7%)、汽车(6.5%)。",
     "risk_warnings": [
+      "数据包滞后（包日期 2026-12-15 < 目标日 2026-12-16），盘面与形态仅供参考。",
       "已抽检 20 只核心候选，未触发减持/立案等负面关键词。",
       "短线承接偏弱（非 ST 跌停 31 只，封板率 57.8%），警惕高位接力退潮风险。"
     ],
@@ -9413,6 +9416,6 @@
     "disclaimer": "仅供量化研究与复盘观察，不构成投资建议。",
     "fallback_reason": "no_llm_configured"
   },
-  "im_card_markdown": "**AlphaSift A股盘后观察 (2026-12-15)**\n> 盘面 **退潮**｜上涨 38.5% · 中位 -0.37%｜涨跌停 41/31（封板 57.8%）｜最高 5板 · 昨涨停 +0.12% · 成交 13,605亿\n**✅ 公告排雷**：抽检 20 只暂未见减持/立案/监管等负面关键词\n**策略概览**：规则 10 组共 46 只候选\n**多策略共识(2)**：000400 许继电气(3策略)、603345 安井食品(2策略)\n**盘后摘要**：盘面处于退潮阶段，上涨 38.5%（中位数 -0.37%），涨跌停 41/31（封板率 57.8%），跨策略共识 2 只\n**形态雷达**：红三兵回踩确认(4只·观察期：洪城环境、悍高集团)；底部倍量阳(9只·观察期·联合OOS+1.69%：平煤股份、宏达股份)；红三兵(7只·观察期·逆风：华微电子、华域汽车)\n**盘后要闻**：双成药业：获准受托生产注射用乙磷康替唑胺钠\n注：量化形态观测与回测基准，非投资建议。",
-  "im_card_chars": 444
+  "im_card_markdown": "**AlphaSift A股盘后观察 (2026-12-15)**\n> ⚠️ **旧包降级**：数据包日期 2026-12-15 落后于目标交易日 2026-12-16，仅供参考\n> 盘面 **退潮**｜上涨 38.5% · 中位 -0.37%｜涨跌停 41/31（封板 57.8%）｜最高 5板 · 昨涨停 +0.12% · 成交 13,605亿\n**✅ 公告排雷**：抽检 20 只暂未见减持/立案/监管等负面关键词\n**策略概览**：规则 10 组共 46 只候选\n**多策略共识(2)**：000400 许继电气(3策略)、603345 安井食品(2策略)\n**盘后摘要**：【旧包降级】盘面处于退潮阶段，上涨 38.5%（中位数 -0.37%），涨跌停 41/31（封板率 57.8%），跨策略共识 2 只\n**形态雷达**：红三兵回踩确认(4只·观察期：洪城环境、悍高集团)；底部倍量阳(9只·观察期·联合OOS+1.69%：平煤股份、宏达股份)；红三兵(7只·观察期·逆风：华微电子、华域汽车)\n**盘后要闻**：美媒：黄仁勋将亮相CES 2027 复职后拟重返全球科技展会舞台\n注：量化形态观测与回测基准，非投资建议。",
+  "im_card_chars": 517
 }
