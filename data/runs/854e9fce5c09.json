@@ -1,0 +1,162 @@
+{
+  "strategy": "volume_breakout",
+  "market": "cn",
+  "strategy_version": "1.2",
+  "strategy_category": "trend",
+  "snapshot_count": 5577,
+  "after_filter_count": 1,
+  "picks": [
+    {
+      "rank": 1,
+      "code": "002182",
+      "name": "宝武镁业",
+      "final_score": 67.621,
+      "screen_score": 70.62099734000002,
+      "llm_score": null,
+      "ranking_reason": "",
+      "risk_summary": "",
+      "price": 10.11,
+      "change_pct": 5.75,
+      "amount": 279468637.4,
+      "total_mv": 10027012601.0,
+      "turnover_rate": 3.09,
+      "volume_ratio": 3.55,
+      "pe_ratio": -53.57499459,
+      "pb_ratio": 1.93055824,
+      "industry": "金属非金属新材料",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": -13.119,
+      "signal_score": 60.0,
+      "ma_bullish": false,
+      "price_above_ma20": true,
+      "macd_status": "neutral",
+      "rsi_status": "neutral",
+      "breakout_20d_pct": 0.6505,
+      "range_20d_pct": 18.671,
+      "volume_ratio_20d": 2.5296,
+      "body_pct": 6.086,
+      "pullback_to_ma20_pct": 6.5489,
+      "consolidation_days_20d": 16,
+      "volatility_20d_pct": 54.1607,
+      "max_drawdown_20d_pct": -6.59,
+      "atr_20_pct": 4.2052,
+      "daily_quality_score": 100.0,
+      "daily_quality_flags": "",
+      "daily_source": "pack",
+      "factor_scores": {
+        "value": 63.5625,
+        "liquidity": 100.0,
+        "momentum": 61.6728,
+        "reversal": 5.0,
+        "activity": 74.6534,
+        "stability": 39.8277,
+        "size": 100.0,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": null,
+      "llm_sector": "",
+      "llm_theme": "",
+      "llm_tags": [],
+      "llm_catalysts": [],
+      "llm_risks": [],
+      "llm_thesis": "",
+      "llm_style_fit": "",
+      "llm_watch_items": [],
+      "llm_invalidators": [],
+      "risk_score": 25.0,
+      "risk_level": "low",
+      "risk_penalty": 3.0,
+      "risk_flags": [
+        "negative_or_invalid_pe"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: 未发现额外加分项"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 0.0
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [],
+          "tags": []
+        }
+      },
+      "post_analysis_tags": [],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    }
+  ],
+  "run_id": "854e9fce5c09",
+  "track": "rules",
+  "llm_ranked": false,
+  "llm_market_view": "",
+  "llm_selection_logic": "",
+  "llm_portfolio_risk": "",
+  "llm_coverage": null,
+  "llm_parse_errors": [],
+  "degradation": [],
+  "snapshot_source": "em_datacenter",
+  "source_errors": [],
+  "deep_analysis_requested": false,
+  "post_analyzers": [
+    "scorecard"
+  ],
+  "daily_enriched": true,
+  "daily_enrich_count": 58,
+  "risk_enabled": true,
+  "portfolio_diversity_enabled": true,
+  "portfolio_concentration_notes": [],
+  "saved_path": "track/data/runs/854e9fce5c09.json",
+  "created_at": "2026-12-16T20:01:39.818641+00:00",
+  "portfolio_topic_exposure": {
+    "金属非金属新材料": {
+      "count": 1,
+      "share_pct": 100.0,
+      "codes": [
+        "002182"
+      ],
+      "overconcentrated": false
+    }
+  },
+  "overconcentrated_topics": [],
+  "replacement_candidates": [],
+  "daily_source_counts": {
+    "pack": 58
+  },
+  "daily_quality_flag_counts": {}
+}
