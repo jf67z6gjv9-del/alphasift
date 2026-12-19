@@ -1,5 +1,5 @@
 {
- "evaluated_at": "2026-12-18T16:29:08+00:00",
+ "evaluated_at": "2026-12-19T01:27:45+00:00",
  "entry_mode_switch_date": "2026-11-21",
  "windows": [
   5,
@@ -5996,7 +5996,7 @@
    }
   },
   "a8b6e06aabdc": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -6147,7 +6147,7 @@
    }
   },
   "5276ade07cbe": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -8494,7 +8494,7 @@
    }
   },
   "b4d68127acb6": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -8645,7 +8645,7 @@
    }
   },
   "6d05a2f8db17": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -8796,7 +8796,7 @@
    }
   },
   "4dfb06633bb3": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -8947,7 +8947,7 @@
    }
   },
   "6fec41b3cfdd": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -11245,7 +11245,7 @@
    }
   },
   "a1a31c0f5c3e": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -11396,7 +11396,7 @@
    }
   },
   "70b9f0720af3": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -13694,7 +13694,7 @@
    }
   },
   "71b7cfee3273": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -13750,43 +13750,48 @@
     "10": {
      "entry_mode": "next_open",
      "benchmark": "S&P 500 (SPY)",
-     "benchmark_return_pct": null,
-     "pending": 5,
+     "benchmark_return_pct": -2.0392,
+     "pending": 0,
      "picks": {
       "FIS": {
-       "status": "pending",
-       "return_pct": null,
-       "excess_return_pct": null,
+       "status": "ok",
+       "return_pct": -7.7026,
+       "excess_return_pct": -5.6634,
        "entry_open": 25.9812,
-       "entry_date": "2026-12-04"
+       "entry_date": "2026-12-04",
+       "exit_date": "2026-12-17"
       },
       "PBR": {
-       "status": "pending",
-       "return_pct": null,
-       "excess_return_pct": null,
+       "status": "ok",
+       "return_pct": -0.8156,
+       "excess_return_pct": 1.2236,
        "entry_open": 16.0005,
-       "entry_date": "2026-12-04"
+       "entry_date": "2026-12-04",
+       "exit_date": "2026-12-17"
       },
       "PBR-A": {
-       "status": "pending",
-       "return_pct": null,
-       "excess_return_pct": null,
+       "status": "ok",
+       "return_pct": -0.3644,
+       "excess_return_pct": 1.6748,
        "entry_open": 14.1917,
-       "entry_date": "2026-12-04"
+       "entry_date": "2026-12-04",
+       "exit_date": "2026-12-17"
       },
       "BBD": {
-       "status": "pending",
-       "return_pct": null,
-       "excess_return_pct": null,
+       "status": "ok",
+       "return_pct": -3.1373,
+       "excess_return_pct": -1.0981,
        "entry_open": 2.55,
-       "entry_date": "2026-12-04"
+       "entry_date": "2026-12-04",
+       "exit_date": "2026-12-17"
       },
       "CMCSA": {
-       "status": "pending",
-       "return_pct": null,
-       "excess_return_pct": null,
+       "status": "ok",
+       "return_pct": 0.9486,
+       "excess_return_pct": 2.9878,
        "entry_open": 25.3,
-       "entry_date": "2026-12-04"
+       "entry_date": "2026-12-04",
+       "exit_date": "2026-12-17"
       }
      },
      "untradable": 0,
@@ -13840,7 +13845,7 @@
    }
   },
   "aa7232c0e665": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -13896,43 +13901,48 @@
     "10": {
      "entry_mode": "next_open",
      "benchmark": "S&P 500 (SPY)",
-     "benchmark_return_pct": null,
-     "pending": 5,
+     "benchmark_return_pct": -2.0392,
+     "pending": 0,
      "picks": {
       "PCG": {
-       "status": "pending",
-       "return_pct": null,
-       "excess_return_pct": null,
+       "status": "ok",
+       "return_pct": -0.7407,
+       "excess_return_pct": 1.2985,
        "entry_open": 14.85,
-       "entry_date": "2026-12-04"
+       "entry_date": "2026-12-04",
+       "exit_date": "2026-12-17"
       },
       "ACN": {
-       "status": "pending",
-       "return_pct": null,
-       "excess_return_pct": null,
+       "status": "ok",
+       "return_pct": -15.7559,
+       "excess_return_pct": -13.7167,
        "entry_open": 254.0,
-       "entry_date": "2026-12-04"
+       "entry_date": "2026-12-04",
+       "exit_date": "2026-12-17"
       },
       "WMB": {
-       "status": "pending",
-       "return_pct": null,
-       "excess_return_pct": null,
+       "status": "ok",
+       "return_pct": -1.6606,
+       "excess_return_pct": 0.3786,
        "entry_open": 71.5583,
-       "entry_date": "2026-12-04"
+       "entry_date": "2026-12-04",
+       "exit_date": "2026-12-17"
       },
       "MLM": {
-       "status": "pending",
-       "return_pct": null,
-       "excess_return_pct": null,
+       "status": "ok",
+       "return_pct": -5.0696,
+       "excess_return_pct": -3.0304,
        "entry_open": 565.92,
-       "entry_date": "2026-12-04"
+       "entry_date": "2026-12-04",
+       "exit_date": "2026-12-17"
       },
       "DG": {
-       "status": "pending",
-       "return_pct": null,
-       "excess_return_pct": null,
+       "status": "ok",
+       "return_pct": 3.707,
+       "excess_return_pct": 5.7462,
        "entry_open": 135.42,
-       "entry_date": "2026-12-04"
+       "entry_date": "2026-12-04",
+       "exit_date": "2026-12-17"
       }
      },
      "untradable": 0,
@@ -16139,7 +16149,7 @@
    }
   },
   "24286f2e76e9": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -16285,7 +16295,7 @@
    }
   },
   "29dbafdb9b0a": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -18329,7 +18339,7 @@
    }
   },
   "87400d67660f": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -18475,7 +18485,7 @@
    }
   },
   "12b55f0b7220": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -18504,7 +18514,7 @@
        "status": "ok",
        "return_pct": -12.2928,
        "excess_return_pct": -8.7842,
-       "entry_open": 21.72,
+       "entry_open": 21.5382,
        "entry_date": "2026-12-08",
        "exit_date": "2026-12-14"
       },
@@ -18552,7 +18562,7 @@
        "status": "pending",
        "return_pct": null,
        "excess_return_pct": null,
-       "entry_open": 21.72,
+       "entry_open": 21.5382,
        "entry_date": "2026-12-08"
       },
       "NU": {
@@ -18597,7 +18607,7 @@
        "status": "pending",
        "return_pct": null,
        "excess_return_pct": null,
-       "entry_open": 21.72,
+       "entry_open": 21.5382,
        "entry_date": "2026-12-08"
       },
       "NU": {
@@ -20789,7 +20799,7 @@
    }
   },
   "3b8a2eb6e0fd": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -20935,7 +20945,7 @@
    }
   },
   "52244cd42715": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -21665,7 +21675,7 @@
    }
   },
   "8c3ee3751230": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -21811,7 +21821,7 @@
    }
   },
   "5e70c0389f02": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -22667,49 +22677,54 @@
    }
   },
   "a4e076e2fec6": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
      "entry_mode": "next_open",
      "benchmark": "S&P 500 (SPY)",
-     "benchmark_return_pct": null,
-     "pending": 5,
+     "benchmark_return_pct": 2.3192,
+     "pending": 0,
      "picks": {
       "CTVA": {
-       "status": "pending",
-       "return_pct": null,
-       "excess_return_pct": null,
+       "status": "ok",
+       "return_pct": 2.0645,
+       "excess_return_pct": -0.2547,
        "entry_open": 7.75,
-       "entry_date": "2026-12-11"
+       "entry_date": "2026-12-11",
+       "exit_date": "2026-12-17"
       },
       "PBR-A": {
-       "status": "pending",
-       "return_pct": null,
-       "excess_return_pct": null,
+       "status": "ok",
+       "return_pct": 1.0,
+       "excess_return_pct": -1.3192,
        "entry_open": 14.0,
-       "entry_date": "2026-12-11"
+       "entry_date": "2026-12-11",
+       "exit_date": "2026-12-17"
       },
       "PBR": {
-       "status": "pending",
-       "return_pct": null,
-       "excess_return_pct": null,
+       "status": "ok",
+       "return_pct": 0.89,
+       "excess_return_pct": -1.4292,
        "entry_open": 15.73,
-       "entry_date": "2026-12-11"
+       "entry_date": "2026-12-11",
+       "exit_date": "2026-12-17"
       },
       "TAP": {
-       "status": "pending",
-       "return_pct": null,
-       "excess_return_pct": null,
+       "status": "ok",
+       "return_pct": -2.2129,
+       "excess_return_pct": -4.5321,
        "entry_open": 37.96,
-       "entry_date": "2026-12-11"
+       "entry_date": "2026-12-11",
+       "exit_date": "2026-12-17"
       },
       "BBD": {
-       "status": "pending",
-       "return_pct": null,
-       "excess_return_pct": null,
+       "status": "ok",
+       "return_pct": 2.9167,
+       "excess_return_pct": 0.5975,
        "entry_open": 2.4,
-       "entry_date": "2026-12-11"
+       "entry_date": "2026-12-11",
+       "exit_date": "2026-12-17"
       }
      },
      "untradable": 0,
@@ -22808,49 +22823,54 @@
    }
   },
   "9fc6fff9aa37": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
      "entry_mode": "next_open",
      "benchmark": "S&P 500 (SPY)",
-     "benchmark_return_pct": null,
-     "pending": 5,
+     "benchmark_return_pct": 2.3192,
+     "pending": 0,
      "picks": {
       "EXE": {
-       "status": "pending",
-       "return_pct": null,
-       "excess_return_pct": null,
+       "status": "ok",
+       "return_pct": -2.3183,
+       "excess_return_pct": -4.6375,
        "entry_open": 83.25,
-       "entry_date": "2026-12-11"
+       "entry_date": "2026-12-11",
+       "exit_date": "2026-12-17"
       },
       "HUM": {
-       "status": "pending",
-       "return_pct": null,
-       "excess_return_pct": null,
+       "status": "ok",
+       "return_pct": 0.9481,
+       "excess_return_pct": -1.3711,
        "entry_open": 425.08,
-       "entry_date": "2026-12-11"
+       "entry_date": "2026-12-11",
+       "exit_date": "2026-12-17"
       },
       "EQT": {
-       "status": "pending",
-       "return_pct": null,
-       "excess_return_pct": null,
+       "status": "ok",
+       "return_pct": -9.0656,
+       "excess_return_pct": -11.3848,
        "entry_open": 50.3,
-       "entry_date": "2026-12-11"
+       "entry_date": "2026-12-11",
+       "exit_date": "2026-12-17"
       },
       "CMS": {
-       "status": "pending",
-       "return_pct": null,
-       "excess_return_pct": null,
+       "status": "ok",
+       "return_pct": -2.6211,
+       "excess_return_pct": -4.9403,
        "entry_open": 70.58,
-       "entry_date": "2026-12-11"
+       "entry_date": "2026-12-11",
+       "exit_date": "2026-12-17"
       },
       "CASY": {
-       "status": "pending",
-       "return_pct": null,
-       "excess_return_pct": null,
+       "status": "ok",
+       "return_pct": 1.1363,
+       "excess_return_pct": -1.1829,
        "entry_open": 744.51,
-       "entry_date": "2026-12-11"
+       "entry_date": "2026-12-11",
+       "exit_date": "2026-12-17"
       }
      },
      "untradable": 0,
@@ -24409,7 +24429,7 @@
    }
   },
   "45a0451f1013": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -24550,7 +24570,7 @@
    }
   },
   "b1f3c2f5add6": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -26722,7 +26742,7 @@
    }
   },
   "cebc0c8b9331": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -26863,7 +26883,7 @@
    }
   },
   "074a618f9173": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -29029,7 +29049,7 @@
    }
   },
   "fec5508acdbc": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -29041,27 +29061,37 @@
       "FIS": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 23.06,
+       "entry_date": "2026-12-17"
       },
       "PBR": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 15.45,
+       "entry_date": "2026-12-17"
       },
       "PBR-A": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 13.81,
+       "entry_date": "2026-12-17"
       },
       "TAP": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 36.02,
+       "entry_date": "2026-12-17"
       },
       "PURR": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 7.97,
+       "entry_date": "2026-12-17"
       }
      },
      "untradable": 0,
@@ -29076,27 +29106,37 @@
       "FIS": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 23.06,
+       "entry_date": "2026-12-17"
       },
       "PBR": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 15.45,
+       "entry_date": "2026-12-17"
       },
       "PBR-A": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 13.81,
+       "entry_date": "2026-12-17"
       },
       "TAP": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 36.02,
+       "entry_date": "2026-12-17"
       },
       "PURR": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 7.97,
+       "entry_date": "2026-12-17"
       }
      },
      "untradable": 0,
@@ -29111,27 +29151,37 @@
       "FIS": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 23.06,
+       "entry_date": "2026-12-17"
       },
       "PBR": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 15.45,
+       "entry_date": "2026-12-17"
       },
       "PBR-A": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 13.81,
+       "entry_date": "2026-12-17"
       },
       "TAP": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 36.02,
+       "entry_date": "2026-12-17"
       },
       "PURR": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 7.97,
+       "entry_date": "2026-12-17"
       }
      },
      "untradable": 0,
@@ -29140,7 +29190,7 @@
    }
   },
   "070950b98fe4": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -29152,27 +29202,37 @@
       "GM": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 82.51,
+       "entry_date": "2026-12-17"
       },
       "WFC": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 75.43,
+       "entry_date": "2026-12-17"
       },
       "EMR": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 159.04,
+       "entry_date": "2026-12-17"
       },
       "ELV": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 356.72,
+       "entry_date": "2026-12-17"
       },
       "QCOM": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 161.97,
+       "entry_date": "2026-12-17"
       }
      },
      "untradable": 0,
@@ -29187,27 +29247,37 @@
       "GM": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 82.51,
+       "entry_date": "2026-12-17"
       },
       "WFC": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 75.43,
+       "entry_date": "2026-12-17"
       },
       "EMR": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 159.04,
+       "entry_date": "2026-12-17"
       },
       "ELV": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 356.72,
+       "entry_date": "2026-12-17"
       },
       "QCOM": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 161.97,
+       "entry_date": "2026-12-17"
       }
      },
      "untradable": 0,
@@ -29222,27 +29292,37 @@
       "GM": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 82.51,
+       "entry_date": "2026-12-17"
       },
       "WFC": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 75.43,
+       "entry_date": "2026-12-17"
       },
       "EMR": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 159.04,
+       "entry_date": "2026-12-17"
       },
       "ELV": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 356.72,
+       "entry_date": "2026-12-17"
       },
       "QCOM": {
        "status": "pending",
        "return_pct": null,
-       "excess_return_pct": null
+       "excess_return_pct": null,
+       "entry_open": 161.97,
+       "entry_date": "2026-12-17"
       }
      },
      "untradable": 0,
@@ -31246,7 +31326,7 @@
    }
   },
   "9971bd3d41f6": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -31357,7 +31437,7 @@
    }
   },
   "81e3f9182619": {
-   "evaluated_at": "2026-12-18T01:36:27+00:00",
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -33122,6 +33202,228 @@
        "excess_return_pct": null
       },
       "BPCL.NS": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      }
+     },
+     "untradable": 0,
+     "untradable_share_pct": 0.0
+    }
+   }
+  },
+  "aab46dae7d97": {
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
+   "final": false,
+   "windows": {
+    "5": {
+     "entry_mode": "next_open",
+     "benchmark": "S&P 500 (SPY)",
+     "benchmark_return_pct": null,
+     "pending": 5,
+     "picks": {
+      "FIS": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      },
+      "CTVA": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      },
+      "BBD": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      },
+      "TAP": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      },
+      "PBR-A": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      }
+     },
+     "untradable": 0,
+     "untradable_share_pct": 0.0
+    },
+    "10": {
+     "entry_mode": "next_open",
+     "benchmark": "S&P 500 (SPY)",
+     "benchmark_return_pct": null,
+     "pending": 5,
+     "picks": {
+      "FIS": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      },
+      "CTVA": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      },
+      "BBD": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      },
+      "TAP": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      },
+      "PBR-A": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      }
+     },
+     "untradable": 0,
+     "untradable_share_pct": 0.0
+    },
+    "20": {
+     "entry_mode": "next_open",
+     "benchmark": "S&P 500 (SPY)",
+     "benchmark_return_pct": null,
+     "pending": 5,
+     "picks": {
+      "FIS": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      },
+      "CTVA": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      },
+      "BBD": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      },
+      "TAP": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      },
+      "PBR-A": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      }
+     },
+     "untradable": 0,
+     "untradable_share_pct": 0.0
+    }
+   }
+  },
+  "8ac8ce7e5bcb": {
+   "evaluated_at": "2026-12-19T01:27:45+00:00",
+   "final": false,
+   "windows": {
+    "5": {
+     "entry_mode": "next_open",
+     "benchmark": "S&P 500 (SPY)",
+     "benchmark_return_pct": null,
+     "pending": 5,
+     "picks": {
+      "C": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      },
+      "T": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      },
+      "RCL": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      },
+      "DIS": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      },
+      "PSX": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      }
+     },
+     "untradable": 0,
+     "untradable_share_pct": 0.0
+    },
+    "10": {
+     "entry_mode": "next_open",
+     "benchmark": "S&P 500 (SPY)",
+     "benchmark_return_pct": null,
+     "pending": 5,
+     "picks": {
+      "C": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      },
+      "T": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      },
+      "RCL": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      },
+      "DIS": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      },
+      "PSX": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      }
+     },
+     "untradable": 0,
+     "untradable_share_pct": 0.0
+    },
+    "20": {
+     "entry_mode": "next_open",
+     "benchmark": "S&P 500 (SPY)",
+     "benchmark_return_pct": null,
+     "pending": 5,
+     "picks": {
+      "C": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      },
+      "T": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      },
+      "RCL": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      },
+      "DIS": {
+       "status": "pending",
+       "return_pct": null,
+       "excess_return_pct": null
+      },
+      "PSX": {
        "status": "pending",
        "return_pct": null,
        "excess_return_pct": null
