@@ -1,0 +1,28 @@
+{
+  "schema_version": 3,
+  "run_id": "ab6b10f6138f",
+  "strategy": "blue_chip_income",
+  "market": "cn",
+  "strategy_version": "1.1",
+  "strategy_category": "income",
+  "created_at": "2026-12-21T19:55:55.269182+00:00",
+  "picks": 5,
+  "snapshot_count": 5576,
+  "after_filter_count": 60,
+  "snapshot_source": "em_datacenter",
+  "source_error_count": 0,
+  "source_errors": [],
+  "degradation_count": 0,
+  "degradation": [],
+  "llm_ranked": false,
+  "llm_coverage": null,
+  "daily_enriched": false,
+  "daily_enrich_count": 0,
+  "daily_source_counts": {},
+  "daily_quality_flag_counts": {},
+  "post_analyzers": [
+    "scorecard"
+  ],
+  "path": "track/data/runs/ab6b10f6138f.json",
+  "report_path": "track/data/runs/ab6b10f6138f.md"
+}
