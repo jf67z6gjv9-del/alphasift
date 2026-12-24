@@ -1,0 +1,30 @@
+{
+  "schema_version": 3,
+  "run_id": "de4b3eb5198e",
+  "strategy": "volume_breakout",
+  "market": "cn",
+  "strategy_version": "1.2",
+  "strategy_category": "trend",
+  "created_at": "2026-12-24T17:26:07.133461+00:00",
+  "picks": 5,
+  "snapshot_count": 5574,
+  "after_filter_count": 5,
+  "snapshot_source": "em_datacenter",
+  "source_error_count": 0,
+  "source_errors": [],
+  "degradation_count": 0,
+  "degradation": [],
+  "llm_ranked": false,
+  "llm_coverage": null,
+  "daily_enriched": true,
+  "daily_enrich_count": 42,
+  "daily_source_counts": {
+    "pack": 42
+  },
+  "daily_quality_flag_counts": {},
+  "post_analyzers": [
+    "scorecard"
+  ],
+  "path": "track/data/runs/de4b3eb5198e.json",
+  "report_path": "track/data/runs/de4b3eb5198e.md"
+}
