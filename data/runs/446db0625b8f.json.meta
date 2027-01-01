@@ -1,0 +1,28 @@
+{
+  "schema_version": 3,
+  "run_id": "446db0625b8f",
+  "strategy": "global_value",
+  "market": "in",
+  "strategy_version": "1.1",
+  "strategy_category": "value",
+  "created_at": "2027-01-01T18:28:51.159379+00:00",
+  "picks": 5,
+  "snapshot_count": 634,
+  "after_filter_count": 83,
+  "snapshot_source": "yahoo_screener",
+  "source_error_count": 0,
+  "source_errors": [],
+  "degradation_count": 0,
+  "degradation": [],
+  "llm_ranked": false,
+  "llm_coverage": null,
+  "daily_enriched": false,
+  "daily_enrich_count": 0,
+  "daily_source_counts": {},
+  "daily_quality_flag_counts": {},
+  "post_analyzers": [
+    "scorecard"
+  ],
+  "path": "track/data/runs/446db0625b8f.json",
+  "report_path": "track/data/runs/446db0625b8f.md"
+}

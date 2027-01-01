@@ -3,12 +3,12 @@
   "object": "DailyReport",
   "trade_date": "2026-12-31",
   "pack_trade_date": "2026-12-31",
-  "expected_trade_date": "2027-01-01",
+  "expected_trade_date": "2027-01-02",
   "pack_is_stale": true,
-  "stale_reason": "pack_trade_date=2026-12-31 < expected_trade_date=2027-01-01",
+  "stale_reason": "pack_trade_date=2026-12-31 < expected_trade_date=2027-01-02",
   "detail_url": "",
   "market": "cn",
-  "generated_at": "2026-12-31T18:04:25.883200+00:00",
+  "generated_at": "2027-01-01T18:29:47.975916+00:00",
   "usage_policy": "cn_only_regime_slice_only",
   "strategy_display_names": {
     "balanced_alpha": "均衡多因子",
@@ -27,63 +27,63 @@
   "strategy_track_stats": {
     "balanced_alpha": {
       "track": "rules",
-      "t5_matched": 85,
-      "t5_avg_excess_pct": 1.44,
-      "t5_beat_rate_pct": 45.9
+      "t5_matched": 90,
+      "t5_avg_excess_pct": 1.2,
+      "t5_beat_rate_pct": 43.3
     },
     "blue_chip_income": {
       "track": "rules",
-      "t5_matched": 85,
-      "t5_avg_excess_pct": 0.53,
-      "t5_beat_rate_pct": 62.4
+      "t5_matched": 90,
+      "t5_avg_excess_pct": 0.5,
+      "t5_beat_rate_pct": 61.1
     },
     "capital_heat": {
       "track": "rules",
-      "t5_matched": 85,
-      "t5_avg_excess_pct": -0.21,
-      "t5_beat_rate_pct": 44.7
+      "t5_matched": 90,
+      "t5_avg_excess_pct": -0.4,
+      "t5_beat_rate_pct": 42.2
     },
     "dual_low": {
       "track": "rules",
-      "t5_matched": 85,
-      "t5_avg_excess_pct": 2.49,
-      "t5_beat_rate_pct": 77.6
+      "t5_matched": 90,
+      "t5_avg_excess_pct": 2.41,
+      "t5_beat_rate_pct": 76.7
     },
     "low_volatility_quality": {
       "track": "rules",
-      "t5_matched": 85,
-      "t5_avg_excess_pct": 1.34,
-      "t5_beat_rate_pct": 58.8
+      "t5_matched": 90,
+      "t5_avg_excess_pct": 1.19,
+      "t5_beat_rate_pct": 56.7
     },
     "momentum_quality": {
       "track": "rules",
-      "t5_matched": 85,
+      "t5_matched": 90,
       "t5_avg_excess_pct": -0.23,
-      "t5_beat_rate_pct": 42.4
+      "t5_beat_rate_pct": 42.2
     },
     "oversold_reversal": {
       "track": "rules",
-      "t5_matched": 85,
-      "t5_avg_excess_pct": 0.92,
-      "t5_beat_rate_pct": 55.3
+      "t5_matched": 90,
+      "t5_avg_excess_pct": 0.52,
+      "t5_beat_rate_pct": 54.4
     },
     "quality_value": {
       "track": "rules",
-      "t5_matched": 85,
-      "t5_avg_excess_pct": 2.27,
-      "t5_beat_rate_pct": 68.2
+      "t5_matched": 90,
+      "t5_avg_excess_pct": 2.15,
+      "t5_beat_rate_pct": 66.7
     },
     "shrink_pullback": {
       "track": "rules",
-      "t5_matched": 85,
+      "t5_matched": 90,
       "t5_avg_excess_pct": 0.82,
-      "t5_beat_rate_pct": 58.8
+      "t5_beat_rate_pct": 60.0
     },
     "volume_breakout": {
       "track": "rules",
-      "t5_matched": 43,
-      "t5_avg_excess_pct": 0.93,
-      "t5_beat_rate_pct": 53.5
+      "t5_matched": 48,
+      "t5_avg_excess_pct": 0.37,
+      "t5_beat_rate_pct": 50.0
     }
   },
   "market_regime": {
@@ -11918,11 +11918,13 @@
         "code": "601117",
         "name": "中国化学",
         "negative_event_flags": [],
-        "announcement_categories": [],
-        "announcement_summary": "2026-12-29 20261224中国化学2026年第一次临时股东会法律意见书 | 2026-12-29 中国化学2026年第一次临时股东会决议公告 | 2026-12-28 中国化学关于经营情况简报的公告（2026年1-11月）",
-        "matched_announcement": "20261224中国化学2026年第一次临时股东会法律意见书",
-        "announcement_date": "2026-12-29",
-        "days_ago": 2,
+        "announcement_categories": [
+          "诉讼担保"
+        ],
+        "announcement_summary": "2027-01-01 中国化学关于全资子公司为其参股公司提供担保的公告 | 2027-01-01 中国化学第六届董事会第七次会议决议公告 | 2026-12-29 20261224中国化学2026年第一次临时股东会法律意见书",
+        "matched_announcement": "中国化学关于全资子公司为其参股公司提供担保的公告",
+        "announcement_date": "2027-01-01",
+        "days_ago": 0,
         "recency": "recent",
         "consensus_count": 1
       },
@@ -11933,10 +11935,10 @@
         "announcement_categories": [
           "股权激励"
         ],
-        "announcement_summary": "2026-12-29 恒生电子股份有限公司关于2020年员工持股计划存续期即将届满的提示性公告 | 2026-12-02 恒生电子股份有限公司关于与关联人共同投资暨关联交易的公告 | 2026-12-02 恒生电子股份有限公司第九届董事会第十七次会议决议公告",
-        "matched_announcement": "恒生电子股份有限公司关于2020年员工持股计划存续期即将届满的提示性公告",
-        "announcement_date": "2026-12-29",
-        "days_ago": 2,
+        "announcement_summary": "2027-01-01 恒生电子股份有限公司关于与关联人共同投资暨关联交易的进展公告 | 2026-12-29 恒生电子股份有限公司关于2020年员工持股计划存续期即将届满的提示性公告 | 2026-12-02 恒生电子股份有限公司关于与关联人共同投资暨关联交易的公告",
+        "matched_announcement": "恒生电子股份有限公司关于与关联人共同投资暨关联交易的进展公告",
+        "announcement_date": "2027-01-01",
+        "days_ago": 0,
         "recency": "recent",
         "consensus_count": 1
       },
@@ -11978,46 +11980,46 @@
   "market_news": {
     "items": [
       {
-        "title": "报道称黑客入侵Datadog系统 获取了合作伙伴数据",
-        "summary": "【报道称黑客入侵Datadog系统 获取了合作伙伴数据】据报道，黑客入侵了Datadog系统，获取了合作伙伴数据。Datadog短线跳水跌近4%。",
-        "published_at": "01-01 01:40",
+        "title": "长城汽车12月销量13.5万辆 同比增长8.56%",
+        "summary": "长城汽车12月销量13.5万辆，同比增长8.56%。",
+        "published_at": "01-01 22:10",
         "source": "东方财富7x24",
         "category": "市场要闻"
       },
       {
-        "title": "亚马逊LEO称亚马逊将与SpaceX合作",
-        "summary": "【亚马逊LEO称亚马逊将与SpaceX合作】亚马逊LEO称亚马逊将于1月7日与SpaceX合作，利用“猎鹰9号”火箭发射24颗卫星。",
-        "published_at": "01-01 01:07",
+        "title": "乐道汽车将于二季度推出全新战略产品",
+        "summary": "【乐道汽车将于二季度推出全新战略产品】1月1日，蔚来创始人、董事长、CEO李斌宣布，乐道汽车将于今年二季度推出全新战略产品，定位智能双舱中大型SUV，瞄准家庭油转电市场。",
+        "published_at": "01-01 19:12",
         "source": "东方财富7x24",
         "category": "市场要闻"
       },
       {
-        "title": "中科美菱：副总经理王小成离任",
-        "summary": "【中科美菱：副总经理王小成离任】中科美菱公告，公司副总经理王小成因工作变动，自2026年12月31日起不再担任公司副总经理职务，离任后不再担任公司及其控股子公司其它职务。",
-        "published_at": "12-31 23:45",
+        "title": "蔚来李斌发布新年全员信：2027年是蔚来的三个关键之年",
+        "summary": "【蔚来李斌发布新年全员信：2027年是蔚来的三个关键之年】1月1日，蔚来创始人、董事长、CEO李斌在全员内部信中指出，2027年是蔚来扩大并巩固高端市场领先优势的关键之年，是深化体系能力建设与全员经营组织变革的关键之年，是为未来三到五年持续增长打好基础的关键之年。",
+        "published_at": "01-01 18:26",
         "source": "东方财富7x24",
         "category": "市场要闻"
       },
       {
-        "title": "山鹰国际：收到上交所终止上市事先告知书",
-        "summary": "【山鹰国际：收到上交所终止上市事先告知书】山鹰国际(600567.SH)公告称，公司于2026年12月31日收到上海证券交易所上市公司管理一部下发的《关于山鹰国际控股股份公司的终止上市事先告知书》。截至2026年12月31日，公司股票已连续20个交易日的每日股票收盘价均低于1元…",
-        "published_at": "12-31 23:02",
+        "title": "2026年吉利汽车集团销量超312万辆 同比增长3%",
+        "summary": "【2026年吉利汽车集团销量超312万辆，同比增长3%】1月1日，据“吉利汽车集团”公众号消息，吉利汽车集团2026年全年累计销量3120533辆，同比增长3%；2027年年度销量目标350万辆。",
+        "published_at": "01-01 18:13",
         "source": "东方财富7x24",
-        "category": "宏观政策"
+        "category": "市场要闻"
       },
       {
-        "title": "美股矿业及金属股走高",
-        "summary": "【美股矿业及金属股走高】美股矿业及金属股走高，Freeport-McMoRan上涨12.7%，南方铜业上涨7.3%，泰克资源上涨5.5%，必和必拓上涨3.3%，力拓上涨2.9%。",
-        "published_at": "12-31 22:38",
+        "title": "2026年吉利汽车集团销量超312万辆",
+        "summary": "【2026年吉利汽车集团销量超312万辆】吉利汽车集团微博消息，2026年吉利汽车集团销量超312万辆，2027年度销量目标350万辆，向AI科技型企业转变。",
+        "published_at": "01-01 17:57",
         "source": "东方财富7x24",
-        "category": "海外市场"
+        "category": "板块产业"
       },
       {
-        "title": "Anthropic股价下跌超3%",
-        "summary": "【Anthropic股价下跌超3%】Anthropic股价下跌超3%，报148.55美元/股，总市值报1.99万亿美元。",
-        "published_at": "12-31 22:38",
+        "title": "比亚迪：2026年销售超460万辆",
+        "summary": "【比亚迪：2026年销售超460万辆】1月1日，比亚迪品牌及公关处总经理李云飞表示，比亚迪2026年销售超460万辆，海外年销量首次突破180万辆，同比增长76.5%。",
+        "published_at": "01-01 17:35",
         "source": "东方财富7x24",
-        "category": "海外市场"
+        "category": "市场要闻"
       }
     ],
     "sources": [
@@ -12078,7 +12080,7 @@
     "errors": []
   },
   "degradation": [
-    "Stale pack: pack_trade_date=2026-12-31 < expected_trade_date=2027-01-01"
+    "Stale pack: pack_trade_date=2026-12-31 < expected_trade_date=2027-01-02"
   ],
   "non_goals": [
     "量化形态观测与回测基准，非投资建议。",
@@ -12389,7 +12391,7 @@
     "regime_interpretation": "2026-12-31 全市场情绪处于「主升」阶段：全市场上涨占比 85.3%、中位数 +1.61%，成交额 13184亿；非 ST 涨停 77 只 / 跌停 17 只，首板封板率 77.8%，连板最高 3 板，昨涨停今日均表现 +2.14%。",
     "consensus_and_ai_edge": "多策略共振标的前列：600256广汇能源(2策略)、600060海信视像(2策略)、300130新国都(2策略)；行业主要集中在 银行(14.0%)、汽车(8.0%)、港口航运(6.0%)。",
     "risk_warnings": [
-      "数据包滞后（包日期 2026-12-31 < 目标日 2027-01-01），盘面与形态仅供参考。",
+      "数据包滞后（包日期 2026-12-31 < 目标日 2027-01-02），盘面与形态仅供参考。",
       "公告预警：002008 大族激光 命中 [质押冻结]"
     ],
     "watch_points": [
@@ -12400,6 +12402,6 @@
     "disclaimer": "仅供量化研究与复盘观察，不构成投资建议。",
     "fallback_reason": "no_llm_configured"
   },
-  "im_card_markdown": "**AlphaSift A股盘后观察 (2026-12-31)**\n> ⚠️ **旧包降级**：数据包日期 2026-12-31 落后于目标交易日 2027-01-01，仅供参考\n> 盘面 **主升**｜上涨 85.3% · 中位 +1.61%｜涨跌停 77/17（封板 77.8%）｜最高 3板 · 昨涨停 +2.14% · 成交 13,184亿\n**⚠️ 公告排雷预警（20检/1中）**\n- 002008 大族激光 [12-17·质押冻结]: 关于控股股东部分股份解除质押及质押的公告\n**策略概览**：规则 10 组共 50 只候选\n**多策略共识(4)**：600256 广汇能源(2策略)、600060 海信视像(2策略)、300130 新国都(2策略)、002315 焦点科技(2策略)\n**盘后摘要**：【旧包降级】盘面处于主升阶段，上涨 85.3%（中位数 +1.61%），涨跌停 77/17（封板率 77.8%），公告排雷命中 1 只预警\n**形态雷达**：红三兵(9只·观察期·联合OOS+1.14%：中科飞测、盛科通信)；底部倍量阳(33只·观察期·联合OOS+1.09%：紫金矿业、江西铜业)；双底突破(19只·观察期·联合OOS+0.12%：紫金矿业、银轮股份)\n**盘后要闻**：报道称黑客入侵Datadog系统 获取了合作伙伴数据\n注：量化形态观测与回测基准，非投资建议。",
-  "im_card_chars": 602
+  "im_card_markdown": "**AlphaSift A股盘后观察 (2026-12-31)**\n> ⚠️ **旧包降级**：数据包日期 2026-12-31 落后于目标交易日 2027-01-02，仅供参考\n> 盘面 **主升**｜上涨 85.3% · 中位 +1.61%｜涨跌停 77/17（封板 77.8%）｜最高 3板 · 昨涨停 +2.14% · 成交 13,184亿\n**⚠️ 公告排雷预警（20检/1中）**\n- 002008 大族激光 [12-17·质押冻结]: 关于控股股东部分股份解除质押及质押的公告\n**策略概览**：规则 10 组共 50 只候选\n**多策略共识(4)**：600256 广汇能源(2策略)、600060 海信视像(2策略)、300130 新国都(2策略)、002315 焦点科技(2策略)\n**盘后摘要**：【旧包降级】盘面处于主升阶段，上涨 85.3%（中位数 +1.61%），涨跌停 77/17（封板率 77.8%），公告排雷命中 1 只预警\n**形态雷达**：红三兵(9只·观察期·联合OOS+1.14%：中科飞测、盛科通信)；底部倍量阳(33只·观察期·联合OOS+1.09%：紫金矿业、江西铜业)；双底突破(19只·观察期·联合OOS+0.12%：紫金矿业、银轮股份)\n**盘后要闻**：长城汽车12月销量13.5万辆 同比增长8.56%\n注：量化形态观测与回测基准，非投资建议。",
+  "im_card_chars": 601
 }
